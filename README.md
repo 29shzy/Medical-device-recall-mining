@@ -1,9 +1,4 @@
-\# 🏥 Medical Device Recall \& Refusal Pattern Mining
-
-
-
 An end-to-end regulatory intelligence and NLP data science pipeline that ingests live U.S. FDA medical device enforcement/recall data, resolves noisy manufacturer names using fuzzy string matching, clusters unstructured failure descriptions into root-cause themes, and serves an interactive executive risk dashboard.
-
 
 
 \## 🚀 Key Capabilities
@@ -17,7 +12,6 @@ An end-to-end regulatory intelligence and NLP data science pipeline that ingests
 \* \*\*Composite Risk Scoring \& Visual Analytics (`src/risk\_and\_visuals.py`):\*\* Weights incidents by FDA recall classification (Class I/II/III) and device class to rank high-risk suppliers and generate Pareto and heatmap charts.
 
 \* \*\*Interactive Web Dashboard (`src/app.py`):\*\* Built with Streamlit to filter incidents by country and severity, inspect the supplier risk leaderboard, and search raw regulatory records.
-
 
 
 \## 📂 Project Structure
