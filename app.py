@@ -6,9 +6,9 @@ st.set_page_config(page_title="Medical Device Recall & Refusal Intelligence", la
 st.title("🏥 Medical Device Recall & Refusal Pattern Mining")
 st.markdown("End-to-end NLP clustering, fuzzy entity resolution, and supplier risk scoring on live FDA device enforcement data.")
 
-# Load processed datasets
-df = pd.read_csv("data/processed/device_patterns_scored.csv", parse_dates=["event_date"])
-leaderboard = pd.read_csv("data/processed/exporter_risk_leaderboard.csv")
+# Load processed datasets from the repository root
+df = pd.read_csv("device_patterns_scored.csv", parse_dates=["event_date"])
+leaderboard = pd.read_csv("exporter_risk_leaderboard.csv")
 
 # Sidebar Filters
 st.sidebar.header("Filter Regulatory Records")
@@ -45,7 +45,7 @@ with tab1:
         st.dataframe(theme_counts, use_container_width=True, hide_index=True)
     with c2:
         st.subheader("Pareto Analysis Chart")
-        st.image("data/processed/charts/pareto_failure_modes.png", use_container_width=True)
+        st.image("pareto_failure_modes.png", use_container_width=True)
 
 with tab2:
     st.subheader("Top Flagged Manufacturers (After RapidFuzz Deduplication)")
