@@ -1,4 +1,5 @@
 # 🏥 Medical Device Recall & Refusal Pattern Mining
+🔗 **Live Interactive Dashboard:** [Launch Streamlit App](https://medical-device-recall-mining-aqfh8racqhtwnrnfwnks4x.streamlit.app)
 
 An end-to-end regulatory intelligence and NLP data science pipeline that ingests live U.S. FDA medical device enforcement/recall data, resolves noisy manufacturer names using fuzzy string matching, clusters unstructured failure descriptions into root-cause themes, and serves an interactive executive risk dashboard.
 
